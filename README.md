@@ -1,12 +1,8 @@
-<p align="center">
-  <a href="https://getartcraft.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/brand/artcraft-logo-white.svg">
-      <img alt="ArtCraft" src="docs/brand/artcraft-logo.svg" width="200">
-    </picture>
-  </a>
-</p>
-
+> **This is Blank's copy of PdfCraft.** It is [PdfCraft](https://github.com/storytold/pdfcraft) by the
+> ArtCraft team at commit `49dcfc2a199cd62210abc943724a771302f913a5`, with one change: the ArtCraft logos are
+> taken out of the app and of this repository, as ArtCraft's terms ask of a modified version
+> (`docs/brand/LICENSE-brand.txt`). [Blank](https://github.com/runblank/blank) builds its PDF editor from the
+> branch `blank`. For PdfCraft itself, use the original repository.
 
 <p align="center">
   <img src="assets/app-icon/hicolor/256x256/apps/ai.storyteller.pdfcraft.png" width="128" height="128" alt="PdfCraft icon: an engraved lion on a red tile">
@@ -639,7 +635,6 @@ part of this repository and PdfCraft, under [`docs/brand/LICENSE-brand.txt`](doc
 Forks and modified versions must remove them.
 
 <p align="center">
-  <a href="https://getartcraft.com/"><img alt="ArtCraft" src="docs/brand/artcraft-mark.svg" width="28"></a><br>
   <sub>Made by the <a href="https://getartcraft.com/">ArtCraft</a> team and community.</sub>
 </p>
 
